@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto mundo — Productos</title>
+  <link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Principal">
+      <a href="../index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="active" href="productos.html">Productos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Productos</h1>
+    <div class="grid">
+      <article class="card grid-3col">
+        <h3>Sedán</h3>
+        <p>Comodidad y rendimiento urbano.</p>
+      </article>
+      <article class="card grid-3col">
+        <h3>SUV</h3>
+        <p>Espacio y seguridad para la familia.</p>
+      </article>
+      <article class="card grid-3col">
+        <h3>Híbridos</h3>
+        <p>Eficiencia y tecnología de punta.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> — Auto mundo</small>
+      <div class="footer-links">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

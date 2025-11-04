@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto mundo — Inicio</title>
+  <link rel="icon" type="image/favicon" href="icons/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Principal">
+      <a class="active" href="index.html">Inicio</a>
+      <a href="html/nosotros.html">Nosotros</a>
+      <a href="html/productos.html">Productos</a>
+      <a href="html/contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="carousel" aria-label="Carrusel Home">
+      <figure class="slide active">
+        <img src="images/crosstrak.png" alt="Vehículo 1">
+        <figcaption>Auto SUV para el confort de tu familia</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="images/hondacivic.webp" alt="Vehículo 2">
+        <figcaption>El hondacivic mas elegante</figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="images/yaris.jpg" alt="Vehículo 3">
+        <figcaption>El auto de ahorro mas eficiente del mercado</figcaption>
+      </figure>
+
+      <div class="controls">
+        <button class="btn prev" aria-label="Anterior">‹</button>
+        <div class="dots" aria-label="Indicadores"></div>
+        <button class="btn next" aria-label="Siguiente">›</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card grid-3col">
+        <h2>Bienvenido a Auto mundo</h2>
+        <p>Estrena hoy con planes flexibles y asesores expertos. Explora nuestro catálogo y encuentra el modelo ideal.</p>
+      </article>
+      <article class="card grid-3col">
+        <h3>Promos</h3>
+        <p>Consulta por bonos de temporada y mantenimiento incluido en modelos seleccionados.</p>
+      </article>
+      <article class="card grid-3col">
+        <h3>Test drives</h3>
+        <p>Reserva una prueba de manejo y vive la experiencia antes de decidir.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> — Auto mundo</small>
+      <div class="footer-links">
+        <a href="html/nosotros.html">Nosotros</a>
+        <a href="html/productos.html">Productos</a>
+        <a href="html/contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="js/app.js"></script>
+</body>
+</html>

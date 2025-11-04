@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto mundo — Contacto</title>
+  <link rel="icon" type="image/svg+xml" href="../icons/favicon.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Principal">
+      <a href="../index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="productos.html">Productos</a>
+      <a class="active" href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contacto</h1>
+    <p>Escríbenos para asesorarte en tu próxima compra.</p>
+    <form class="card" action="#" method="post" onsubmit="alert('Gracias, te contactamos pronto');return false;">
+      <label>Nombre<br><input type="text" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #333;background:#0f0f0f;color:#fff"></label><br><br>
+      <label>Correo<br><input type="email" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #333;background:#0f0f0f;color:#fff"></label><br><br>
+      <label>Mensaje<br><textarea rows="4" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #333;background:#0f0f0f;color:#fff"></textarea></label><br><br>
+      <button type="submit" class="btn" style="padding:10px 16px;border:0;border-radius:10px;background:#4caf50;color:#000;cursor:pointer">Enviar</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> — Auto mundo</small>
+      <div class="footer-links">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
